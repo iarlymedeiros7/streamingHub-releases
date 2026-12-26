@@ -1,12 +1,11 @@
 # streamingHub-releases
 
-Artefatos de release públicos do StreamingHub (binário + painel + checksums).
+Public release artifacts for **StreamingHub** (binary, web panel, and checksums).
 
-O código-fonte é privado. As instalações consultam as **Releases** deste
-repositório para se atualizar automaticamente, sem necessidade de token.
+Source code is private. Installations check the **Releases** tab of this repository for automatic updates with no token required.
 
-Cada release contém:
-- `streaminghub` — binário Linux amd64
-- `web.zip` — painel web
-- `SHA256SUMS` — checksums
-- `streaminghub-update-<versão>.zip` — pacote combinado para update manual (offline)
+Each release contains:
+- `streaminghub` — Linux amd64 binary
+- `web.zip` — web dashboard bundle
+- `SHA256SUMS` — SHA-256 checksums
+- `streaminghub-update-<version>.zip` — combined package for manual (offline) updates
